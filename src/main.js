@@ -47,10 +47,10 @@ async function start() {
   canvas.addEventListener('webglcontextlost', (e) => { e.preventDefault(); plain(); });
 
   /* ----------------------------------------------------------- quality */
-  // [pixel ratio cap, ambient occlusion]; drops one level when frames get slow
+  // [pixel ratio cap, ambient occlusion]: one level down when frames come late, back up once there is time again
   const LEVELS = lite ? [[1.7, 0], [1.3, 0], [1, 0], [0.8, 0]] : [[1.5, 1], [1.2, 1], [1, 1], [1, 0], [0.8, 0]];
   const ratio = (l) => Math.min(devicePixelRatio || 1, LEVELS[l][0], Math.sqrt((lite ? 1.6e6 : 4.2e6) / (innerWidth * innerHeight)));
-  let level = 0, W = 0, H = 0;
+  let level = 0, best = 0, climbed = false, W = 0, H = 0;
   const fit = () => {
     // the browser bar on phones changes the height all the time: only react to real changes
     const h = canvas.clientHeight, w = canvas.clientWidth;
@@ -59,11 +59,18 @@ async function start() {
     stage.resize(w, h, ratio(level));
     film.resize(w / h, w < h ? cues.bands(map.secs, top.offsetHeight, h) : null);
   };
-  const slower = () => {
-    const was = [ratio(level), LEVELS[level][1]];
-    do level++; while (level < LEVELS.length - 1 && ratio(level) === was[0] && LEVELS[level][1] === was[1]);
-    fit();
+  /** Moves to the nearest level that really looks different on this screen. */
+  const shift = (by) => {
+    let to = level + by;
+    while (LEVELS[to] && ratio(to) === ratio(level) && LEVELS[to][1] === LEVELS[level][1]) to += by;
+    if (!LEVELS[to]) return false;
+    level = to; fit();
+    return true;
   };
+  // How often this browser draws at all, taken while loading. A battery saver may halve it, and a cheaper picture would not help then.
+  const beats = [];
+  let pace = 1 / 60;
+  requestAnimationFrame(function beat(t) { beats.push(t); if (!running && beats.length < 600) requestAnimationFrame(beat); });
 
   /* ------------------------------------------------------------ scroll */
   const map = new FilmMap($$('[data-keys]'));
@@ -87,7 +94,7 @@ async function start() {
   }, { passive: true });
 
   /* ------------------------------------------------------------- frame */
-  let u = 0, then = 0, time = 0, dir = 1, running = false, raf = 0, slow = 0, frames = 0, grace = 90, shown = '';
+  let u = 0, then = 0, time = 0, dir = 1, running = false, raf = 0, slow = 0, frames = 0, good = 0, grace = 90, shown = '';
   const mood = (w) => { if (w !== shown) { shown = w; body.dataset.world = w; } };
   // film position where each section begins, and its first and last frame
   const SECT = [3.55, 7.5, 19.5, 20.5, 26.5, 29.5, 34.5, 36.5, 37.5, 99], SPAN = [[0, 3], [4, 7], [8, 19], [19.6, 20], [21, 26], [27, 29], [30, 34], [35, 36], [36.6, 37], [38, 39]];
@@ -138,9 +145,18 @@ async function start() {
 
     // adaptive quality
     if (grace > 0) grace--;
-    else if (real < 0.2) {
+    else if (real < 0.2 && y < footTop) {
       slow += real; frames++;
-      if (frames === 50) { if (slow / frames > 0.0225 && level < LEVELS.length - 1) { slower(); grace = 40; } slow = frames = 0; }
+      if (frames === 50) {
+        const late = slow / frames / pace;
+        slow = frames = 0;
+        good = late < 1.15 ? good + 1 : 0;
+        if (late > 1.35) {
+          if (climbed) best = level + 1; // this level was tried again and is still too much
+          climbed = false;
+          if (shift(1)) grace = 40;
+        } else if (good >= 3 && level > best && u === aim) { climbed = shift(-1); good = 0; grace = 40; }
+      }
     }
   }
   const run = (on) => { if (on === running) return; running = on; if (on) { then = performance.now(); raf = requestAnimationFrame(frame); } else cancelAnimationFrame(raf); };
@@ -251,6 +267,8 @@ async function start() {
       if (k < 1) requestAnimationFrame(assemble);
     })();
   }
+  const gaps = beats.slice(1).map((t, i) => t - beats[i]).sort((a, b) => a - b);
+  pace = Math.min(1 / 28, Math.max(1 / 60, gaps[Math.floor(gaps.length * 0.15)] / 1000 || 0));
   run(true);
 
   let width = innerWidth, height = innerHeight;

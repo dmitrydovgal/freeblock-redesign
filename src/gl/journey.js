@@ -473,8 +473,8 @@ export class Journey {
       const c = Math.max(0, Math.min(4, floor(u - 21)));
       const a = this.images[c], b = this.images[c + 1];
       if (a) stage.shared.uImg0.value = a;
-      if (b) stage.shared.uImg1.value = b;
-      stage.shared.uImgOn.value = a && b ? 1 : 0;
+      if (b || a) stage.shared.uImg1.value = b || a; // the next picture may still be loading
+      stage.shared.uImgOn.value = a ? 1 : 0;
     }
 
     /* pointer pushes blocks aside */

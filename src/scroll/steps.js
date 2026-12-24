@@ -84,7 +84,12 @@ export class Steps {
   settle() {
     if (!this.enabled || this.busy || this.held || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const { lenis, map } = this, y = lenis.scroll;
-    if (y < this.end - 2) { this.go(this.dir < 0 ? Math.floor(map.u(y)) : Math.ceil(map.u(y)), Math.min(3, Math.floor(map.u(y)))); return; }
+    if (y < this.end - 2) {
+      const u = map.u(y);
+      if (Math.abs(u - Math.round(u)) < 0.01) return; // already on a frame: a finger lifted late is not another step
+      this.go(this.dir < 0 ? Math.floor(u) : Math.ceil(u), Math.min(3, Math.floor(u)));
+      return;
+    }
     const aim = lenis.targetScroll ?? y, S = map.stops;
     let i = 0;
     while (i < S.length - 1 && S[i + 1].y <= aim + 2) i++;
