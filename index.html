@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Блокчейн-разработка под ключ — Telegram Mini Apps и Web3 | FreeBlock</title>
+<meta name="description" content="Разработка блокчейн-проектов под ключ: Telegram Mini Apps, криптокошельки, смарт-контракты и криптопроцессинг. Реальные кейсы FreeBlock. Оценка по задачам.">
+<meta name="theme-color" content="#0032FF">
+<link rel="canonical" href="https://freeblock.dev/">
+<link rel="alternate" hreflang="ru" href="https://freeblock.dev/">
+<link rel="alternate" hreflang="en" href="https://freeblock.dev/en">
+<link rel="alternate" hreflang="x-default" href="https://freeblock.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FreeBlock">
+<meta property="og:title" content="Блокчейн-разработка под ключ — Telegram Mini Apps и Web3 | FreeBlock">
+<meta property="og:description" content="Разработка блокчейн-проектов под ключ: Telegram Mini Apps, криптокошельки, смарт-контракты и криптопроцессинг. Реальные кейсы FreeBlock. Оценка по задачам.">
+<meta property="og:url" content="https://freeblock.dev/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://freeblock.dev/assets/manifest/android-icon-192x192.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Блокчейн-разработка под ключ — Telegram Mini Apps и Web3 | FreeBlock">
+<meta name="twitter:description" content="Разработка блокчейн-проектов под ключ: Telegram Mini Apps, криптокошельки, смарт-контракты и криптопроцессинг. Реальные кейсы FreeBlock. Оценка по задачам.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preload" href="/fonts/flex-display-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/src/styles/main.css">
+<link rel="stylesheet" href="/src/styles/film.css">
+<script>
+  // The scroll film needs WebGL 2. Without it the page stays a plain, fully readable document.
+  if (window.WebGL2RenderingContext) document.documentElement.classList.add('film', 'is-loading');
+</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://freeblock.dev/#organization", "name": "FreeBlock", "description": "FreeBlock — команда блокчейн- и продуктовой разработки: Telegram Mini Apps, криптокошельки, смарт-контракты, web- и mobile-приложения.", "email": "info@freeblock.dev", "sameAs": ["https://t.me/FreeBlockOfficial"], "url": "https://freeblock.dev/", "logo": {"@type": "ImageObject", "url": "https://freeblock.dev/assets/manifest/android-icon-192x192.png"}}, {"@type": "WebSite", "@id": "https://freeblock.dev/#website", "url": "https://freeblock.dev/", "name": "FreeBlock", "publisher": {"@id": "https://freeblock.dev/#organization"}, "inLanguage": ["ru", "en"]}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Можно обратиться без технического задания?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Начните с описания идеи, пользователей и главного сценария. Поможем определить границы MVP, требования и вопросы, которые нужно решить до разработки."}}, {"@type": "Question", "name": "Как формируется стоимость разработки?", "acceptedAnswer": {"@type": "Answer", "text": "Оцениваем объём интерфейсов, бизнес-логику, интеграции, работу с активами и требования к инфраструктуре. После обсуждения задачи подготовим состав работ и оценку по этапам."}}, {"@type": "Question", "name": "Сколько занимает разработка блокчейн-проекта?", "acceptedAnswer": {"@type": "Answer", "text": "Срок зависит от состава продукта и его текущего состояния. Отдельный модуль и платформа с backend, интерфейсами и интеграциями требуют разного объёма работы. План и этапы согласуем после разбора задачи."}}, {"@type": "Question", "name": "Можно доработать существующий продукт?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Сначала изучим текущий код, архитектуру и ограничения. Затем предложим план доработок, интеграций или развития отдельных модулей."}}, {"@type": "Question", "name": "Работаете с NDA и кому принадлежит код?", "acceptedAnswer": {"@type": "Answer", "text": "Перед обсуждением деталей можем подписать NDA. Порядок передачи исходного кода, доступов и прав на результат фиксируем в договоре."}}, {"@type": "Question", "name": "Как вы подходите к безопасности?", "acceptedAnswer": {"@type": "Answer", "text": "Прорабатываем доступы и модель угроз, тестируем ключевые сценарии. Для смарт-контрактов отдельно согласуем объём аудита и проверку исправлений. Любая проверка имеет границы и не исключает все риски."}}, {"@type": "Question", "name": "Какие блокчейны и технологии используете?", "acceptedAnswer": {"@type": "Answer", "text": "Работаем с EVM-сетями, TON, Solana и другими платформами из нашего каталога. Выбор зависит от продукта, экосистемы, интеграций и действующих правил платформы."}}, {"@type": "Question", "name": "Что происходит после запуска?", "acceptedAnswer": {"@type": "Answer", "text": "Согласуем формат поддержки, документацию и доступы. Дальнейшие задачи — исправления, новые сценарии, оптимизация и развитие интеграций — планируем по потребностям продукта."}}]}]</script>
+</head>
+<body data-world="blue">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M8.5 6H18v9.5" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></symbol>
+  <symbol id="s-tg" viewBox="0 0 40 40"><path d="M27.6651 11.7168L9.93509 18.5538C8.72509 19.0398 8.73209 19.7148 9.71309 20.0158L14.2651 21.4358L24.7971 14.7908C25.2951 14.4878 25.7501 14.6508 25.3761 14.9828L16.8431 22.6838H16.8411L16.8431 22.6848L16.5291 27.3768C16.9891 27.3768 17.1921 27.1658 17.4501 26.9168L19.6611 24.7668L24.2601 28.1638C25.1081 28.6308 25.7171 28.3908 25.9281 27.3788L28.9471 13.1508C29.2561 11.9118 28.4741 11.3508 27.6651 11.7168V11.7168Z" fill="currentColor"/></symbol>
+  <symbol id="s-youtube" viewBox="0 0 40 40"><path fill="currentColor" fill-rule="evenodd" d="M30.3 12.7C29.1 11.5 20 11.5 20 11.5s-9.1 0-10.3 1.2C8.5 13.9 8.5 20 8.5 20s0 6.1 1.2 7.3C10.9 28.5 20 28.5 20 28.5s9.1 0 10.3-1.2c1.2-1.2 1.2-7.3 1.2-7.3s0-6.1-1.2-7.3ZM17.6 24.2v-8.4l7.2 4.2-7.2 4.2Z"/></symbol>
+  <symbol id="s-tiktok" viewBox="0 0 40 40"><path fill="currentColor" d="M23 8h4c.2 3 1.9 5 5 5.4v4c-1.9-.1-3.6-.7-5-1.7v9.1a8 8 0 1 1-8-8c.5 0 1 .1 1.5.2v4.2a3.8 3.8 0 1 0 2.5 3.6V8Z"/></symbol>
+  <symbol id="s-x" viewBox="0 0 40 40"><path transform="translate(9 9) scale(.92)" fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.64 7.584H.47l8.6-9.835L0 1.154h7.594l5.243 6.932 6.064-6.933Zm-1.29 19.49h2.039L6.487 3.24H4.3l13.311 17.403Z"/></symbol>
+  <symbol id="s-insta" viewBox="0 0 40 40"><path d="M21.0281 10C22.1531 10.003 22.7241 10.009 23.2171 10.023L23.4111 10.03C23.6351 10.038 23.8561 10.048 24.1231 10.06C25.1871 10.11 25.9131 10.278 26.5501 10.525C27.2101 10.779 27.7661 11.123 28.3221 11.678C28.8306 12.1779 29.224 12.7826 29.4751 13.45C29.7221 14.087 29.8901 14.813 29.9401 15.878C29.9521 16.144 29.9621 16.365 29.9701 16.59L29.9761 16.784C29.9911 17.276 29.9971 17.847 29.9991 18.972L30.0001 19.718V21.028C30.0025 21.7574 29.9949 22.4868 29.9771 23.216L29.9711 23.41C29.9631 23.635 29.9531 23.856 29.9411 24.122C29.8911 25.187 29.7211 25.912 29.4751 26.55C29.2248 27.2178 28.8312 27.8226 28.3221 28.322C27.8221 28.8303 27.2174 29.2238 26.5501 29.475C25.9131 29.722 25.1871 29.89 24.1231 29.94C23.8858 29.9512 23.6485 29.9612 23.4111 29.97L23.2171 29.976C22.7241 29.99 22.1531 29.997 21.0281 29.999L20.2821 30H18.9731C18.2434 30.0025 17.5136 29.9948 16.7841 29.977L16.5901 29.971C16.3527 29.962 16.1154 29.9517 15.8781 29.94C14.8141 29.89 14.0881 29.722 13.4501 29.475C12.7828 29.2244 12.1783 28.8308 11.6791 28.322C11.1701 27.8223 10.7763 27.2176 10.5251 26.55C10.2781 25.913 10.1101 25.187 10.0601 24.122C10.0489 23.8847 10.0389 23.6474 10.0301 23.41L10.0251 23.216C10.0067 22.4868 9.99833 21.7574 10.0001 21.028V18.972C9.9973 18.2426 10.0046 17.5132 10.0221 16.784L10.0291 16.59C10.0371 16.365 10.0471 16.144 10.0591 15.878C10.1091 14.813 10.2771 14.088 10.5241 13.45C10.7752 12.7819 11.1698 12.177 11.6801 11.678C12.1792 11.1695 12.7832 10.776 13.4501 10.525C14.0881 10.278 14.8131 10.11 15.8781 10.06C16.1441 10.048 16.3661 10.038 16.5901 10.03L16.7841 10.024C17.5133 10.0062 18.2427 9.99857 18.9721 10.001L21.0281 10ZM20.0001 15C18.674 15 17.4022 15.5268 16.4646 16.4645C15.5269 17.4021 15.0001 18.6739 15.0001 20C15.0001 21.3261 15.5269 22.5979 16.4646 23.5355C17.4022 24.4732 18.674 25 20.0001 25C21.3262 25 22.5979 24.4732 23.5356 23.5355C24.4733 22.5979 25.0001 21.3261 25.0001 20C25.0001 18.6739 24.4733 17.4021 23.5356 16.4645C22.5979 15.5268 21.3262 15 20.0001 15ZM20.0001 17C20.3941 16.9999 20.7842 17.0775 21.1482 17.2282C21.5122 17.3789 21.8429 17.5998 22.1216 17.8783C22.4002 18.1569 22.6212 18.4875 22.772 18.8515C22.9229 19.2154 23.0005 19.6055 23.0006 19.9995C23.0007 20.3935 22.9231 20.7836 22.7724 21.1476C22.6217 21.5116 22.4008 21.8423 22.1223 22.121C21.8437 22.3996 21.5131 22.6206 21.1491 22.7714C20.7851 22.9223 20.3951 22.9999 20.0011 23C19.2054 23 18.4424 22.6839 17.8798 22.1213C17.3172 21.5587 17.0011 20.7956 17.0011 20C17.0011 19.2044 17.3172 18.4413 17.8798 17.8787C18.4424 17.3161 19.2054 17 20.0011 17M25.2511 13.5C24.9196 13.5 24.6016 13.6317 24.3672 13.8661C24.1328 14.1005 24.0011 14.4185 24.0011 14.75C24.0011 15.0815 24.1328 15.3995 24.3672 15.6339C24.6016 15.8683 24.9196 16 25.2511 16C25.5826 16 25.9006 15.8683 26.135 15.6339C26.3694 15.3995 26.5011 15.0815 26.5011 14.75C26.5011 14.4185 26.3694 14.1005 26.135 13.8661C25.9006 13.6317 25.5826 13.5 25.2511 13.5Z" fill="currentColor"/></symbol>
+  <symbol id="s-linkedin" viewBox="0 0 40 40"><path d="M21 29H17V17H21V19C21.8526 17.9153 23.1456 17.2686 24.525 17.237C27.0056 17.2508 29.0072 19.2694 29 21.75V29H25V22.25C24.84 21.1326 23.8818 20.3036 22.753 20.306C22.2593 20.3216 21.7932 20.5378 21.4624 20.9046C21.1316 21.2715 20.9646 21.7573 21 22.25V29ZM15 29H11V17H15V29ZM13 15C11.8954 15 11 14.1046 11 13C11 11.8954 11.8954 11 13 11C14.1046 11 15 11.8954 15 13C15 13.5304 14.7893 14.0391 14.4142 14.4142C14.0391 14.7893 13.5304 15 13 15Z" fill="currentColor"/></symbol>
+  <symbol id="s-fb" viewBox="0 0 40 40"><path d="M22 21.5H24.5L25.5 17.5H22V15.5C22 14.47 22 13.5 24 13.5H25.5V10.14C25.174 10.097 23.943 10 22.643 10C19.928 10 18 11.657 18 14.7V17.5H15V21.5H18V30H22V21.5Z" fill="currentColor"/></symbol>
+  <symbol id="s-vk" viewBox="0 0 40 40"><path d="M29.504 26.3808H27.222C26.359 26.3808 26.099 25.6818 24.552 24.1338C23.2 22.8308 22.629 22.6688 22.287 22.6688C21.814 22.6688 21.685 22.7988 21.685 23.4498V25.5018C21.685 26.0568 21.505 26.3818 20.055 26.3818C18.6483 26.2873 17.2842 25.86 16.075 25.135C14.8658 24.41 13.8461 23.4081 13.1 22.2118C11.3284 20.0069 10.0957 17.4189 9.5 14.6538C9.5 14.3118 9.63 14.0018 10.282 14.0018H12.562C13.148 14.0018 13.359 14.2628 13.589 14.8658C14.696 18.1238 16.585 20.9578 17.352 20.9578C17.646 20.9578 17.774 20.8278 17.774 20.0948V16.7388C17.677 15.2078 16.864 15.0788 16.864 14.5248C16.8743 14.3787 16.9411 14.2423 17.0504 14.1446C17.1596 14.047 17.3026 13.9958 17.449 14.0018H21.033C21.523 14.0018 21.685 14.2458 21.685 14.8318V19.3618C21.685 19.8508 21.895 20.0128 22.043 20.0128C22.337 20.0128 22.563 19.8508 23.102 19.3128C24.2574 17.9038 25.2013 16.334 25.904 14.6528C25.9759 14.451 26.1119 14.2782 26.2912 14.1609C26.4705 14.0435 26.6832 13.988 26.897 14.0028H29.178C29.862 14.0028 30.007 14.3448 29.862 14.8328C29.0324 16.6913 28.0058 18.4553 26.8 20.0948C26.554 20.4698 26.456 20.6648 26.8 21.1048C27.026 21.4468 27.826 22.1148 28.363 22.7498C29.145 23.5298 29.794 24.4318 30.285 25.4198C30.481 26.0558 30.155 26.3808 29.504 26.3808Z" fill="currentColor"/></symbol>
+  <symbol id="s-be" viewBox="0 0 40 40"><path d="M15.803 13.731C16.392 13.731 16.922 13.782 17.408 13.886C17.891 13.989 18.303 14.159 18.651 14.394C18.994 14.629 19.262 14.941 19.455 15.333C19.642 15.72 19.735 16.204 19.735 16.776C19.735 17.396 19.595 17.914 19.314 18.327C19.031 18.741 18.614 19.08 18.058 19.342C18.815 19.561 19.376 19.944 19.748 20.488C20.122 21.037 20.305 21.694 20.305 22.464C20.305 23.089 20.186 23.626 19.947 24.077C19.7167 24.5212 19.3826 24.9034 18.973 25.191C18.5488 25.4864 18.0749 25.7031 17.574 25.831C17.0488 25.9688 16.508 26.0381 15.965 26.037H10V13.731H15.803ZM15.452 18.703C15.932 18.703 16.33 18.589 16.644 18.358C16.956 18.13 17.107 17.754 17.107 17.239C17.107 16.953 17.056 16.717 16.956 16.532C16.8586 16.354 16.7144 16.206 16.539 16.104C16.3554 15.9951 16.1528 15.9221 15.942 15.889C15.7122 15.8461 15.4788 15.8257 15.245 15.828H12.71V18.703H15.452ZM15.603 23.942C15.87 23.942 16.124 23.919 16.363 23.865C16.604 23.813 16.818 23.729 17 23.604C17.182 23.484 17.332 23.321 17.44 23.113C17.549 22.907 17.602 22.638 17.602 22.315C17.602 21.681 17.423 21.23 17.069 20.957C16.714 20.687 16.238 20.553 15.655 20.553H12.71V23.943L15.603 23.942ZM24.168 23.901C24.535 24.259 25.064 24.439 25.752 24.439C26.245 24.439 26.671 24.314 27.03 24.066C27.384 23.817 27.6 23.551 27.683 23.276H29.838C29.492 24.348 28.967 25.114 28.249 25.575C27.54 26.038 26.677 26.268 25.669 26.268C24.967 26.268 24.335 26.155 23.769 25.931C23.2257 25.7194 22.7348 25.3925 22.33 24.973C21.9319 24.5436 21.6241 24.0386 21.425 23.488C21.2061 22.8791 21.0977 22.236 21.105 21.589C21.105 20.923 21.216 20.3 21.434 19.725C21.6409 19.1691 21.9587 18.6612 22.368 18.232C22.773 17.812 23.253 17.481 23.812 17.238C24.3998 16.9907 25.0324 16.8675 25.67 16.876C26.424 16.876 27.083 17.022 27.649 17.316C28.1979 17.5966 28.6738 18.0013 29.039 18.498C29.402 18.991 29.661 19.556 29.822 20.189C29.983 20.821 30.039 21.481 29.993 22.172H23.562C23.563 22.876 23.8 23.543 24.168 23.901ZM26.98 19.22C26.689 18.898 26.197 18.724 25.595 18.724C25.204 18.724 24.881 18.789 24.621 18.923C24.3833 19.043 24.1724 19.2101 24.001 19.414C23.8505 19.5991 23.7389 19.8127 23.673 20.042C23.6153 20.2331 23.5781 20.4299 23.562 20.629H27.544C27.486 20.005 27.272 19.544 26.98 19.22ZM23.062 14.557H28.051V15.772H23.062V14.557Z" fill="currentColor"/></symbol>
+  <symbol id="s-bitcointalk" viewBox="0 0 40 40"><path fill-rule="evenodd" fill="currentColor" clip-rule="evenodd" d="M9 20C9 13.925 13.925 9 20 9C26.075 9 31 13.925 31 20C31 26.075 26.075 31 20 31C13.925 31 9 26.075 9 20ZM19 14C19 13.7348 18.8946 13.4804 18.7071 13.2929C18.5196 13.1054 18.2652 13 18 13C17.7348 13 17.4804 13.1054 17.2929 13.2929C17.1054 13.4804 17 13.7348 17 14V15H16C15.7348 15 15.4804 15.1054 15.2929 15.2929C15.1054 15.4804 15 15.7348 15 16C15 16.2652 15.1054 16.5196 15.2929 16.7071C15.4804 16.8946 15.7348 17 16 17H17V23H16C15.7348 23 15.4804 23.1054 15.2929 23.2929C15.1054 23.4804 15 23.7348 15 24C15 24.2652 15.1054 24.5196 15.2929 24.7071C15.4804 24.8946 15.7348 25 16 25H17V26C17 26.2652 17.1054 26.5196 17.2929 26.7071C17.4804 26.8946 17.7348 27 18 27C18.2652 27 18.5196 26.8946 18.7071 26.7071C18.8946 26.5196 19 26.2652 19 26V25H20V26C20 26.2652 20.1054 26.5196 20.2929 26.7071C20.4804 26.8946 20.7348 27 21 27C21.2652 27 21.5196 26.8946 21.7071 26.7071C21.8946 26.5196 22 26.2652 22 26V25C22.493 25 23.211 24.86 23.834 24.412C24.51 23.925 25 23.126 25 22C25 21.149 24.719 20.484 24.29 20C24.719 19.516 25 18.851 25 18C25 16.874 24.509 16.074 23.834 15.588C23.2966 15.2102 22.6569 15.0051 22 15V14C22 13.7348 21.8946 13.4804 21.7071 13.2929C21.5196 13.1054 21.2652 13 21 13C20.7348 13 20.4804 13.1054 20.2929 13.2929C20.1054 13.4804 20 13.7348 20 14V15H19V14ZM19 19V17H22C22.173 17 22.456 17.06 22.666 17.212C22.825 17.326 23 17.526 23 18C23 18.474 22.825 18.674 22.666 18.789C22.4686 18.9212 22.2375 18.9944 22 19H19ZM19 21H22C22.173 21 22.456 21.06 22.666 21.211C22.825 21.326 23 21.526 23 22C23 22.474 22.825 22.674 22.666 22.789C22.4686 22.9212 22.2375 22.9944 22 23H19V21Z"/></symbol>
+</svg>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<svg id="leads" aria-hidden="true"></svg>
+<div class="loader" id="loader" role="status" aria-label="Загрузка"><i class="loader-block"></i><b class="loader-num" aria-hidden="true">0</b></div>
+<div class="jump" id="jump" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <a class="logo" href="#hero" aria-label="FreeBlock, наверх"><svg role="img" aria-hidden="true" viewBox="0 0 2862 603" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M283.948 480.788C330.791 483.641 387.767 458.443 441.134 423.187C432.251 418.523 424.097 410.448 417.538 397.571C383.672 330.956 405.498 257.693 383.776 227.17C362.02 196.647 305.808 144.998 330.791 35.1213C330.791 35.1213 341.652 -8.69702 306.328 29.5875C306.328 29.5875 280.235 -45.7634 271.525 44.0312C271.525 44.0312 224.543 -14.4745 240.817 77.8955C240.817 77.8955 179.886 28.8566 223.086 103.964C223.086 103.964 177.006 84.2299 217.812 135.253C217.812 135.253 177.977 133.338 226.937 177.122C226.937 177.122 164.063 154.987 254.696 252.125C254.696 252.125 232.316 363.846 283.878 480.788H283.948Z" fill="currentColor"/>
+<path d="M475.585 393.847C475.585 393.847 421.525 448.071 355.284 389.461C289.044 330.851 279.294 266.359 242.305 239.49C205.281 212.622 119.575 155.961 96.6733 59.2401C96.6733 59.2401 90.8438 31.8841 70.3715 65.5744C70.3715 65.5744 42.6123 11.8369 39.6976 78.2779C39.6976 78.2779 5.1028 43.5783 22.1747 108.07C22.1747 108.07 -25.6404 87.0834 19.1559 141.656C19.1559 141.656 -18.5272 145.554 30.6759 176.321C30.6759 176.321 -23.732 174.407 50.5237 217.39C50.5237 217.39 -17.1392 213.213 113.884 306.523C113.884 306.523 143.447 364.507 257.884 470.033C257.884 470.033 205.767 484.198 196.016 493.978C196.016 493.978 212.568 537.448 276.865 535.986L304.624 511.554C304.624 511.554 438.562 507.169 448.798 445.113C448.798 445.113 488.736 415.147 523.817 418.07C558.898 420.994 588.739 426.528 582.909 421.342C577.08 416.121 526.072 389.74 526.072 389.74C526.072 389.74 505.288 355.875 475.585 393.812V393.847Z" fill="currentColor"/>
+<path d="M241.789 513.5C241.789 513.5 203.55 547.956 190.156 554.29C176.763 560.624 159.726 574.302 159.726 574.302L152.647 602.146H166.041C166.041 602.146 187.485 589.686 198.901 575.521C210.351 561.355 269.756 526.656 269.756 526.656L241.754 513.465L241.789 513.5ZM196.264 563.826L240.817 526.447L249.11 530.345L196.264 563.792V563.826Z" fill="currentColor"/>
+<path d="M774.885 428.109H709.295V173.036H911.531V224.051H774.885V284.175H882.38V335.19H774.885V428.109ZM937.038 173.036H1090.08C1115.59 173.036 1134.05 178.866 1145.47 190.527C1157.13 201.944 1162.96 220.407 1162.96 245.914V278.709C1162.96 298.872 1159.56 314.541 1152.76 325.715C1146.2 336.89 1135.63 344.299 1121.06 347.943L1166.6 428.109H1095.55L1053.64 351.587H1002.63V428.109H937.038V173.036ZM1097.37 245.914C1097.37 231.338 1090.08 224.051 1075.51 224.051H1002.63V300.573H1075.51C1090.08 300.573 1097.37 293.285 1097.37 278.709V245.914ZM1401.54 428.109H1199.3V173.036H1401.54V224.051H1264.89V273.243H1372.39V324.258H1264.89V377.095H1401.54V428.109ZM1632.84 428.109H1430.6V173.036H1632.84V224.051H1496.19V273.243H1603.69V324.258H1496.19V377.095H1632.84V428.109ZM1661.9 173.036H1807.66C1831.47 173.036 1848.96 178.502 1860.13 189.434C1871.31 200.122 1876.89 216.52 1876.89 238.626C1876.89 253.202 1873.74 265.105 1867.42 274.336C1861.1 283.325 1853.33 289.641 1844.1 293.285C1863.78 298.629 1877.14 311.747 1884.18 332.639C1886.61 340.17 1887.83 348.915 1887.83 358.875C1887.83 382.682 1882.24 400.173 1871.06 411.347C1859.89 422.522 1842.4 428.109 1818.59 428.109H1661.9V173.036ZM1822.24 347.943C1822.24 333.368 1814.95 326.08 1800.37 326.08H1727.49V377.095H1800.37C1814.95 377.095 1822.24 369.807 1822.24 355.231V347.943ZM1811.3 245.914C1811.3 231.338 1804.02 224.051 1789.44 224.051H1727.49V275.065H1789.44C1804.02 275.065 1811.3 267.777 1811.3 253.202V245.914ZM1986.2 377.095H2119.2V428.109H1920.61V173.036H1986.2V377.095ZM2308.77 242.27C2308.77 227.695 2301.48 220.407 2286.9 220.407H2224.96C2210.38 220.407 2203.1 227.695 2203.1 242.27V358.875C2203.1 373.451 2210.38 380.738 2224.96 380.738H2286.9C2301.48 380.738 2308.77 373.451 2308.77 358.875V242.27ZM2374.36 358.875C2374.36 384.382 2368.53 402.966 2356.87 414.627C2345.45 426.044 2326.99 431.753 2301.48 431.753H2210.38C2184.88 431.753 2166.29 426.044 2154.63 414.627C2143.21 402.966 2137.5 384.382 2137.5 358.875V242.27C2137.5 216.763 2143.21 198.3 2154.63 186.883C2166.29 175.222 2184.88 169.392 2210.38 169.392H2301.48C2326.99 169.392 2345.45 175.222 2356.87 186.883C2368.53 198.3 2374.36 216.763 2374.36 242.27V358.875ZM2607.74 424.465C2553.57 429.324 2508.62 431.753 2472.91 431.753C2449.11 431.753 2431.62 426.166 2420.44 414.991C2409.27 403.816 2403.68 386.326 2403.68 362.519V245.914C2403.68 220.407 2409.39 201.944 2420.81 190.527C2432.47 178.866 2451.05 173.036 2476.56 173.036H2607.74V224.051H2491.13C2476.56 224.051 2469.27 231.338 2469.27 245.914V362.519C2469.27 368.106 2470.85 372.6 2474.01 376.001C2477.41 379.159 2481.66 380.738 2486.76 380.738C2491.86 380.738 2497.45 380.738 2503.52 380.738C2509.6 380.495 2515.91 380.253 2522.47 380.01C2529.03 379.767 2535.59 379.524 2542.15 379.281C2548.95 379.038 2557.57 378.552 2568.02 377.823C2578.71 377.095 2591.95 376.244 2607.74 375.273V424.465ZM2702.52 428.109H2636.93V173.036H2702.52V273.243H2735.32L2792.16 173.036H2861.4L2789.98 298.751L2861.03 428.109H2791.8L2735.32 324.258H2702.52V428.109Z" fill="currentColor"/>
+</svg></a>
+  <nav class="top-nav" aria-label="Основное меню">
+    <button type="button" data-menu="services">Услуги</button>
+    <a href="https://freeblock.dev/cases">Кейсы</a>
+    <a href="https://freeblock.dev/feedback">Отзывы</a>
+    <button type="button" data-menu="company">Компания</button>
+    <a href="https://freeblock.dev/blog">Блог</a>
+  </nav>
+  <div class="top-side">
+    <a class="top-lang" href="https://freeblock.dev/en" hreflang="en" lang="en">EN</a>
+    <a class="top-tg" href="https://t.me/FreeBlockOfficial" target="_blank" rel="noopener" aria-label="Telegram: @FreeBlockOfficial"><svg><use href="#s-tg"/></svg></a>
+    <a class="btn btn-s" href="#estimate"><span>Обсудить проект</span></a>
+    <button class="burger" type="button" data-menu="services" aria-label="Открыть меню"><i></i><i></i></button>
+  </div>
+</header>
+
+<dialog class="menu" id="menu" aria-label="Меню" data-lenis-prevent>
+  <div class="menu-in">
+    <button class="menu-x" type="button" data-close aria-label="Закрыть меню"><i></i><i></i></button>
+    <div class="menu-grid">
+      <section><h2>Blockchain и Web3</h2><ul><li><a href="https://freeblock.dev/smart-contracts">Смарт-контракты</a></li><li><a href="https://freeblock.dev/smart-contracts/escrow">Эскроу-контракты</a></li><li><a href="https://freeblock.dev/smart-contract-audit">Аудит смарт-контрактов</a></li><li><a href="https://freeblock.dev/trc-erc-bep-20">Разработка токенов</a></li><li><a href="https://freeblock.dev/razrabotka-stejblkoina">Стейблкоины</a></li><li><a href="https://freeblock.dev/razrabotka-nft-smart-kontrakta-erc721-erc1155">NFT-проекты</a></li><li><a href="https://freeblock.dev/smart-contracts/rwa-tokenization">Токенизация активов</a></li><li><a href="https://freeblock.dev/investment-platform-development">Инвестиционные платформы</a></li><li><a href="https://freeblock.dev/razrabotka-blokchejn-igr-pod-klyuch">Блокчейн-игры</a></li><li><a href="https://freeblock.dev/blockchains">Разработка блокчейнов</a></li><li><a href="https://freeblock.dev/wallets">Криптокошельки</a></li><li><a href="https://freeblock.dev/razrabotkaka-kriptovalyutnoj-cex-birzhi">Криптобиржи CEX</a></li><li><a href="https://freeblock.dev/razrabotka-kriptovalyutnoj-dex-birzhi">Криптобиржи DEX</a></li><li><a href="https://freeblock.dev/prediction-market-development">Рынки предсказаний</a></li><li><a href="https://freeblock.dev/exchangers">Криптообменники</a></li><li><a href="https://freeblock.dev/razrabotka-kriptoprocessinga">Криптопроцессинг</a></li><li><a href="https://freeblock.dev/payment-system-development">Платёжные системы</a></li><li><a href="https://freeblock.dev/trading-bots">Торговые боты</a></li><li><a href="https://freeblock.dev/razrabotka-p2p-crypto-proektov">P2P криптопроекты</a></li></ul></section>
+      <section><h2>Приложения и сервисы</h2><ul><li><a href="https://freeblock.dev/telegram-webapp">Telegram Mini Apps</a></li><li><a href="https://freeblock.dev/ios-app">Приложения для iOS</a></li><li><a href="https://freeblock.dev/android-apps">Приложения для Android</a></li><li><a href="https://freeblock.dev/cross-platform-applications">Кроссплатформенные приложения</a></li><li><a href="https://freeblock.dev/vpn-development">VPN-сервисы</a></li><li><a href="https://freeblock.dev/saas-services">SaaS-сервисы</a></li></ul></section>
+      <section><h2>Разработка ПО</h2><ul><li><a href="https://freeblock.dev/front-end">Frontend-разработка</a></li><li><a href="https://freeblock.dev/back-end">Backend-разработка</a></li><li><a href="https://freeblock.dev/full-stack-dev">Full-stack разработка</a></li><li><a href="https://freeblock.dev/vibe-coding-support">Сопровождение вайбкодинга</a></li><li><a href="https://freeblock.dev/highload-dev">Highload-системы</a></li><li><a href="https://freeblock.dev/crm-systems">CRM-системы</a></li><li><a href="https://freeblock.dev/erp-systems">ERP-системы</a></li><li><a href="https://freeblock.dev/bi-systems">BI-системы</a></li><li><a href="https://freeblock.ai/" target="_blank" rel="noopener">ИИ для бизнеса, freeblock.ai</a></li></ul></section>
+      <section><h2>Для вашего продукта</h2><ul><li><a href="https://freeblock.dev/design">Дизайн</a></li><li><a href="https://freeblock.dev/marketing">Маркетинг</a></li><li><a href="https://freeblock.dev/services">Все услуги</a></li><li><a href="https://freeblock.dev/order">Поможем выбрать решение</a></li></ul></section>
+      <section id="menu-company"><h2>Компания</h2><ul><li><a href="https://freeblock.dev/company">О FREEBLOCK</a></li><li><a href="https://freeblock.dev/team">Команда</a></li><li><a href="https://freeblock.dev/technologies">Технологии</a></li><li><a href="https://freeblock.dev/blockchain">Блокчейны</a></li><li><a href="https://freeblock.dev/vacancies">Вакансии</a></li><li><a href="https://freeblock.dev/order">Контакты</a></li><li><a href="https://freeblock.dev/blog">Блог</a></li></ul></section>
+    </div>
+  </div>
+</dialog>
+
+<nav class="rail" aria-label="Разделы страницы">
+  <a href="#hero"><span>Главная</span></a>
+  <a href="#stats"><span>Цифры</span></a>
+  <a href="#services"><span>Услуги</span></a>
+  <a href="#ai"><span>ИИ</span></a>
+  <a href="#projects"><span>Кейсы</span></a>
+  <a href="#reviews"><span>Отзывы</span></a>
+  <a href="#approach"><span>Процесс</span></a>
+  <a href="#stack"><span>Стек</span></a>
+  <a href="#questions"><span>Вопросы</span></a>
+  <a href="#estimate"><span>Контакты</span></a>
+</nav>
+
+<main>
+
+<section class="sec hero" id="hero" data-world="blue" data-keys="0,1,2,3" style="--n:4;--step:100;--tail:160">
+  <div class="pin">
+    <div class="cue h0" data-cue="-9,.2">
+      <h1 class="d h1"><span class="ln" style="--i:0"><span>Разработка</span></span> <span class="ln il" style="--i:1"><span>блокчейн-</span></span><span class="ln il" style="--i:1.6"><span>проектов</span></span> <span class="ln" style="--i:2.4"><span>под ключ</span></span></h1>
+      <div class="h0-row">
+        <p class="lead r" style="--i:5">Создаём Telegram Mini Apps, криптокошельки, платёжные сервисы и смарт-контракты. Помогаем спроектировать MVP, запустить продукт и развивать его после релиза.</p>
+        <div class="btns r" style="--i:6.5">
+          <a class="btn" href="#estimate"><span>Обсудить проект</span></a>
+          <a class="btn btn-o" href="#projects"><span>Смотреть кейсы</span></a>
+        </div>
+      </div>
+    </div>
+
+    <p class="cue more" data-cue="-9,.12" aria-hidden="true"><span class="r" style="--i:8">Листайте</span><i class="r" style="--i:9"></i></p>
+
+    <div class="cue h1a" data-cue=".74,1.22">
+      <p class="part tl" data-lead="birdX,0.55,0.55,-2.9"><small class="r">Создаём</small><a class="d" href="https://freeblock.dev/telegram-webapp"><span class="ln" style="--i:1"><span>Telegram</span></span> <span class="ln" style="--i:2"><span>Mini Apps</span></span></a></p>
+      <p class="part tr" data-lead="birdX,4.35,0.9,0.1"><a class="d" href="https://freeblock.dev/wallets"><span class="ln" style="--i:3"><span>Крипто&shy;кошельки</span></span></a></p>
+      <p class="part bl" data-lead="birdX,-3.2,-0.1,-0.25"><a class="d" href="https://freeblock.dev/payment-system-development"><span class="ln" style="--i:4"><span>Платёжные</span></span> <span class="ln" style="--i:5"><span>сервисы</span></span></a></p>
+      <p class="part br" data-lead="birdX,-0.75,0.5,3.9"><small class="r" style="--i:5">и</small><a class="d" href="https://freeblock.dev/smart-contracts"><span class="ln" style="--i:6"><span>Смарт-</span></span><span class="ln" style="--i:7"><span>контракты</span></span></a></p>
+    </div>
+
+    <div class="cue h2a" data-cue="1.74,2.22">
+      <p class="lead r">Помогаем</p>
+      <ol class="stages">
+        <li class="d" data-lead="cube,0.6,0.55,0.75"><span class="ln" style="--i:1"><span>спроектировать</span></span> <span class="ln" style="--i:2"><span>MVP,</span></span></li>
+        <li class="d" data-lead="cube,-0.2,1.62,1.62"><span class="ln" style="--i:3"><span>запустить</span></span> <span class="ln" style="--i:4"><span>продукт</span></span></li>
+        <li class="d" data-lead="cube,-1.9,-1.4,2.55"><span class="ln" style="--i:5"><span>и развивать его</span></span> <span class="ln" style="--i:6"><span>после релиза</span></span></li>
+      </ol>
+    </div>
+
+    <div class="cue h3a" data-cue="2.76,3.1">
+      <p class="d h1"><span class="ln" style="--i:0"><span>Можно без ТЗ</span></span></p>
+      <div class="h0-row">
+        <p class="lead r" style="--i:3">Начнём с вашей идеи и задачи, которую нужно решить.</p>
+        <div class="btns r" style="--i:4"><a class="btn" href="#estimate"><span>Обсудить проект</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec stats" id="stats" data-world="white" data-keys="4,5,6,7" style="--n:4;--step:85;--tail:150">
+  <div class="pin">
+    <div class="cue sec-h" data-cue="3.86,7.2">
+      <h2 class="d h2"><span class="ln" style="--i:1"><span>Наш опыт</span></span> <span class="ln" style="--i:2"><span>в цифрах*</span></span></h2>
+    </div>
+    <div class="cue stat" data-cue="3.9,4.36">
+      <p class="d stat-l"><b class="alt">88</b> <span class="ln" style="--i:2"><span>кейсов</span></span> <span class="ln" style="--i:3"><span>в портфолио</span></span></p>
+      <div class="thumbs r" style="--i:5" aria-hidden="true"><img src="/cases/s/metaswap.webp" width="72" height="72" alt="" loading="lazy" decoding="async"><img src="/cases/s/beexpay.webp" width="72" height="72" alt="" loading="lazy" decoding="async"><img src="/cases/s/awex.webp" width="72" height="72" alt="" loading="lazy" decoding="async"><img src="/cases/s/sawa.webp" width="72" height="72" alt="" loading="lazy" decoding="async"><img src="/cases/s/ninja.webp" width="72" height="72" alt="" loading="lazy" decoding="async"><img src="/cases/s/pinot.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></div>
+      <a class="btn r" style="--i:7" href="https://freeblock.dev/cases"><span>Смотреть кейсы</span></a>
+    </div>
+    <div class="cue stat" data-cue="4.64,5.36">
+      <p class="d stat-l"><b class="alt">51</b> <span class="ln" style="--i:1"><span>блокчейн</span></span> <span class="ln" style="--i:2"><span>в каталоге</span></span></p>
+      <div class="minis r" style="--i:4" aria-hidden="true"><img src="/logos/ethereum.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/binance.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/polygon.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/tron.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/solana.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/bitcoin.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/ton.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/arbitrum.svg" width="40" height="40" alt="" loading="lazy" decoding="async"></div>
+      <a class="btn r" style="--i:6" href="https://freeblock.dev/blockchain"><span>Все блокчейны</span></a>
+    </div>
+    <div class="cue stat" data-cue="5.64,6.36">
+      <p class="d stat-l"><b class="alt">137</b> <span class="ln" style="--i:1"><span>технологий</span></span> <span class="ln" style="--i:2"><span>в стеке</span></span></p>
+      <div class="minis r" style="--i:4" aria-hidden="true"><img src="/logos/react.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/nodejs.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/type_script.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/nextjs.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/docker.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/nestjs.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/js.svg" width="40" height="40" alt="" loading="lazy" decoding="async"><img src="/logos/web3.svg" width="40" height="40" alt="" loading="lazy" decoding="async"></div>
+      <a class="btn r" style="--i:6" href="https://freeblock.dev/technologies"><span>Наш стек</span></a>
+    </div>
+    <div class="cue stat" data-cue="6.64,7.2">
+      <p class="d stat-l"><b class="alt">8</b> <span class="ln" style="--i:1"><span>лет</span></span> <span class="ln" style="--i:2"><span>разработки,</span></span> <span class="ln" style="--i:3"><span>2018–2026</span></span></p>
+      <pre class="code r" style="--i:5" aria-hidden="true"><code><b>const</b> idea = product.define();
+<b>await</b> team.build(idea);
+<b>await</b> tests.run();</code></pre>
+      <a class="btn r" style="--i:6" href="https://freeblock.dev/company"><span>О команде FreeBlock</span></a>
+    </div>
+    <p class="cue note r" data-cue="3.95,7.2" style="--i:9">* По кейсам и каталогам этой версии сайта. Работаем с 2018 года. Показаны не все проекты.</p>
+  </div>
+</section>
+
+<section class="sec services" id="services" data-world="ice" data-keys="8,9,10,11,12,13,14,15,16,17,18,19" style="--n:12;--step:42;--tail:150">
+  <div class="pin">
+    <div class="cue sec-h" data-cue="7.8,19.2">
+      <p class="tag r">01 / Что разрабатываем</p>
+      <h2 class="d h2"><span class="ln" style="--i:1"><span>Найдём решение</span></span> <span class="ln" style="--i:2"><span>для вашей задачи</span></span></h2>
+      <p class="lead r" style="--i:4">Запускаете новый продукт или развиваете существующий — выберите направление, чтобы посмотреть состав работ, подход и примеры.</p>
+    </div>
+    <ol class="cue sv-list" data-cue="7.85,19.2">
+      <li class="r" style="--i:3"><button type="button" data-go="8">Telegram Mini Apps</button></li>
+      <li class="r" style="--i:3.45"><button type="button" data-go="9">Криптокошельки</button></li>
+      <li class="r" style="--i:3.9"><button type="button" data-go="10">Смарт-контракты</button></li>
+      <li class="r" style="--i:4.35"><button type="button" data-go="11">Аудит смарт-контрактов</button></li>
+      <li class="r" style="--i:4.8"><button type="button" data-go="12">Криптопроцессинг</button></li>
+      <li class="r" style="--i:5.25"><button type="button" data-go="13">Блокчейн-игры</button></li>
+      <li class="r" style="--i:5.7"><button type="button" data-go="14">Криптобиржи</button></li>
+      <li class="r" style="--i:6.15"><button type="button" data-go="15">NFT-маркетплейсы</button></li>
+      <li class="r" style="--i:6.6"><button type="button" data-go="16">Трейдинг-боты</button></li>
+      <li class="r" style="--i:7.05"><button type="button" data-go="17">Разработка блокчейнов</button></li>
+      <li class="r" style="--i:7.5"><button type="button" data-go="18">Криптообменники</button></li>
+      <li class="r" style="--i:7.95"><button type="button" data-go="19">Токенизация активов</button></li>
+    </ol>
+    <div class="sv-items">
+      <article class="cue sv" data-cue="7.84,8.36">
+        <p class="num r"><b>01</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/telegram-webapp"><span class="ln" style="--i:1"><span>Telegram</span></span> <span class="ln" style="--i:2"><span>Mini Apps</span></span></a></h3>
+        <p class="r" style="--i:3">Магазины, сервисы и продукты внутри Telegram. Интерфейс, backend, платежи, интеграции и админ-панель.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/telegram-webapp"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="8.64,9.36">
+        <p class="num r"><b>02</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/wallets"><span class="ln" style="--i:1"><span>Криптокошельки</span></span></a></h3>
+        <p class="r" style="--i:3">Хранение и операции с активами в web и mobile. Прорабатываем модель доступа, переводы, обмен и интеграции.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/wallets"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="9.64,10.36">
+        <p class="num r"><b>03</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/smart-contracts"><span class="ln" style="--i:1"><span>Смарт-контракты</span></span></a></h3>
+        <p class="r" style="--i:3">Токены, стейкинг, лаунчпады и бизнес-логика в блокчейне. Разработка, тестирование и подготовка к запуску.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/smart-contracts"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="10.64,11.36">
+        <p class="num r"><b>04</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/smart-contract-audit"><span class="ln" style="--i:1"><span>Аудит смарт-</span></span><span class="ln" style="--i:2"><span>контрактов</span></span></a></h3>
+        <p class="r" style="--i:3">Проверяем логику, права доступа и сценарии атак. Обсуждаем границы проверки, отчёт и повторную проверку исправлений.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/smart-contract-audit"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="11.64,12.36">
+        <p class="num r"><b>05</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/razrabotka-kriptoprocessinga"><span class="ln" style="--i:1"><span>Криптопроцессинг</span></span></a></h3>
+        <p class="r" style="--i:3">Приём криптоплатежей, платёжные ссылки и кабинеты. Связываем операции с вашей платформой и учётными системами.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/razrabotka-kriptoprocessinga"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="12.64,13.36">
+        <p class="num r"><b>06</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/razrabotka-blokchejn-igr-pod-klyuch"><span class="ln" style="--i:1"><span>Блокчейн-игры</span></span></a></h3>
+        <p class="r" style="--i:3">Игровые механики, цифровые активы и взаимодействие с кошельками. От прототипа до серверной части и релиза.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/razrabotka-blokchejn-igr-pod-klyuch"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="13.64,14.36">
+        <p class="num r"><b>07</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/razrabotkaka-kriptovalyutnoj-cex-birzhi"><span class="ln" style="--i:1"><span>Криптобиржи</span></span></a></h3>
+        <p class="r" style="--i:3">Торговые операции, ликвидность и управление активами. Проектируем архитектуру биржи, кабинеты и инструменты контроля.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/razrabotkaka-kriptovalyutnoj-cex-birzhi"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="14.64,15.36">
+        <p class="num r"><b>08</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/smart-contracts/nft-marketplace"><span class="ln" style="--i:1"><span>NFT-</span></span><span class="ln" style="--i:2"><span>маркетплейсы</span></span></a></h3>
+        <p class="r" style="--i:3">Выпуск, продажа и аукционы NFT. Разрабатываем смарт-контракты, витрину коллекций и подключение кошельков.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/smart-contracts/nft-marketplace"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="15.64,16.36">
+        <p class="num r"><b>09</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/trading-bots"><span class="ln" style="--i:1"><span>Трейдинг-боты</span></span></a></h3>
+        <p class="r" style="--i:3">Автоматизация стратегий, арбитраж и копитрейдинг. Интеграции с биржами, лимиты риска и мониторинг операций.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/trading-bots"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="16.64,17.36">
+        <p class="num r"><b>10</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/blockchains"><span class="ln" style="--i:1"><span>Разработка</span></span> <span class="ln" style="--i:2"><span>блокчейнов</span></span></a></h3>
+        <p class="r" style="--i:3">Собственная сеть, узлы и инфраструктура. Прорабатываем архитектуру, механику сети, инструменты управления и запуск.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/blockchains"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="17.64,18.36">
+        <p class="num r"><b>11</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/exchangers"><span class="ln" style="--i:1"><span>Криптообменники</span></span></a></h3>
+        <p class="r" style="--i:3">Обмен криптовалют с удобным кабинетом. Курсы, заявки, платёжные интеграции и управление операциями.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/exchangers"><span>Подробнее об услуге</span></a>
+      </article>
+      <article class="cue sv" data-cue="18.64,19.2">
+        <p class="num r"><b>12</b> / 12</p>
+        <h3 class="d h3"><a href="https://freeblock.dev/smart-contracts/rwa-tokenization"><span class="ln" style="--i:1"><span>Токенизация</span></span> <span class="ln" style="--i:2"><span>активов</span></span></a></h3>
+        <p class="r" style="--i:3">Цифровое представление реальных активов. Реестр владения, правила передачи токенов и кабинет инвестора.</p>
+        <a class="btn r" style="--i:4" href="https://freeblock.dev/smart-contracts/rwa-tokenization"><span>Подробнее об услуге</span></a>
+      </article>
+    </div>
+    <div class="cue sv-more" data-cue="7.9,19.2" data-cue-tall="18.7,19.2">
+      <a class="link r" style="--i:8" href="https://freeblock.dev/services">Все услуги</a>
+      <p class="r" style="--i:9">Другие направления: <a href="https://freeblock.dev/telegram-bots">Разработка Telegram-ботов</a>, <a href="https://freeblock.dev/cases/decentralized-app">dApps</a>, <a href="https://freeblock.dev/cases/defi-protocols">DeFi</a>, <a href="https://freeblock.dev/vpn-development">Разработка VPN-сервисов</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec ai" id="ai" data-world="ink" data-keys="20" style="--n:1;--step:0;--tail:210;--hold:40">
+  <div class="pin">
+    <div class="cue mid" data-cue="19.8,20.16">
+      <h2 class="d h1 h-ai"><span class="ln" style="--i:1"><span>Внедрение ИИ</span></span> <span class="ln" style="--i:2"><span>в бизнес</span></span></h2>
+      <p class="lead r" style="--i:4">Создаём ИИ-ассистентов и чат-ботов, автоматизируем работу с заявками и документами. Посмотрите примеры и выберите решение для своей команды.</p>
+      <a class="btn r" style="--i:6" href="https://freeblock.ai/" target="_blank" rel="noopener"><span>Перейти на freeblock.ai</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec cases" id="projects" data-world="ink" data-keys="21,22,23,24,25,26" style="--n:6;--step:85;--tail:170">
+  <div class="pin">
+    <div class="cue sec-h" data-cue="20.8,26.2">
+      <p class="tag r">02 / От задачи к продукту</p>
+      <h2 class="d h2 h2-s"><span class="ln" style="--i:1"><span>То, что мы</span></span> <span class="ln" style="--i:2"><span>уже сделали</span></span></h2>
+    </div>
+    <div class="cs-items">
+      <article class="cue cs" data-cue="20.86,21.34">
+        <img class="alt" src="/cases/metaswap.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+        <p class="num r"><b>01</b> / 06</p>
+        <h3 class="d h1 h-cs"><a href="https://freeblock.dev/cases/blockchains/metaswap"><span class="ln" style="--i:1"><span>MetaSwap</span></span></a></h3>
+        <p class="cs-k r" style="--i:3">Кастодиальный крипто-кошелек в Telegram Web App</p>
+        <p class="r" style="--i:4">Авторизация: Telegram-бот, 2FA. Кошелек: Баланс, активы, мультивалютность. Транзакции: Пополнение, переводы, оффчейн-операции. Автоконвертация: Настраиваемые адреса.</p>
+        <div class="btns r" style="--i:5"><a class="btn" href="https://freeblock.dev/cases/blockchains/metaswap"><span>Открыть кейс</span><span class="vh"> MetaSwap</span></a><a class="btn btn-o btn-v" href="https://www.youtube.com/watch?v=bPX6Tyek8b4" target="_blank" rel="noopener"><span>Видео</span></a></div>
+      </article>
+      <article class="cue cs" data-cue="21.66,22.34">
+        <img class="alt" src="/cases/beexpay.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+        <p class="num r"><b>02</b> / 06</p>
+        <h3 class="d h1 h-cs"><a href="https://freeblock.dev/cases/telegram-miniapp/beex-pay"><span class="ln" style="--i:1"><span>BeeXPay.app</span></span></a></h3>
+        <p class="cs-k r" style="--i:3">Telegram Mini App крипто кошелёк</p>
+        <p class="r" style="--i:4">Дашборд баланса и активов с быстрыми действиями Deposit Withdraw Transfer Convert. Карточный кошелек с отображением лимитов и деталей карты. Онбординг Sign in Create an account.</p>
+        <div class="btns r" style="--i:5"><a class="btn" href="https://freeblock.dev/cases/telegram-miniapp/beex-pay"><span>Открыть кейс</span><span class="vh"> BeeXPay.app</span></a></div>
+      </article>
+      <article class="cue cs" data-cue="22.66,23.34">
+        <img class="alt" src="/cases/awex.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+        <p class="num r"><b>03</b> / 06</p>
+        <h3 class="d h1 h-cs"><a href="https://freeblock.dev/cases/blockchains/awex"><span class="ln" style="--i:1"><span>Awex</span></span></a></h3>
+        <p class="cs-k r" style="--i:3">B2B сервис для криптобиржи</p>
+        <p class="r" style="--i:4">Создан сервис для выставления платежных ссылок для криптовалютной биржи.</p>
+        <div class="btns r" style="--i:5"><a class="btn" href="https://freeblock.dev/cases/blockchains/awex"><span>Открыть кейс</span><span class="vh"> Awex</span></a></div>
+      </article>
+      <article class="cue cs" data-cue="23.66,24.34">
+        <img class="alt" src="/cases/sawa.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+        <p class="num r"><b>04</b> / 06</p>
+        <h3 class="d h1 h-cs"><a href="https://freeblock.dev/cases/smart-contract/sawa-lounchpad"><span class="ln" style="--i:1"><span>SAWA</span></span> <span class="ln" style="--i:2"><span>Launchpad</span></span></a></h3>
+        <p class="cs-k r" style="--i:3">IDO лаунчпад и DeFi платформа</p>
+        <p class="r" style="--i:4">Разработка лаунчпада IDO для запуска проектов на различных блокчейнах. Создание маркетплейса для торговли аллокациями и собственным токеном.</p>
+        <div class="btns r" style="--i:5"><a class="btn" href="https://freeblock.dev/cases/smart-contract/sawa-lounchpad"><span>Открыть кейс</span><span class="vh"> SAWA Launchpad</span></a></div>
+      </article>
+      <article class="cue cs" data-cue="24.66,25.34">
+        <img class="alt" src="/cases/ninja.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+        <p class="num r"><b>05</b> / 06</p>
+        <h3 class="d h1 h-cs"><a href="https://freeblock.dev/cases/blockchain-games/money-ninja"><span class="ln" style="--i:1"><span>Money</span></span> <span class="ln" style="--i:2"><span>Ninja</span></span></a></h3>
+        <p class="cs-k r" style="--i:3">Telegram Mini App с PvP режимом</p>
+        <p class="r" style="--i:4">PvP-бой Ниндзя vs Самурай с таймером раунда. Выбор зоны атаки: голова торс ноги. Боевые навыки и спецприём Shadow Strike. Экран победы/поражения с начислением награды.</p>
+        <div class="btns r" style="--i:5"><a class="btn" href="https://freeblock.dev/cases/blockchain-games/money-ninja"><span>Открыть кейс</span><span class="vh"> Money Ninja</span></a></div>
+      </article>
+      <article class="cue cs" data-cue="25.66,26.16">
+        <img class="alt" src="/cases/pinot.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+        <p class="num r"><b>06</b> / 06</p>
+        <h3 class="d h1 h-cs"><a href="https://freeblock.dev/cases/blockchains/pinot"><span class="ln" style="--i:1"><span>piNot</span></span></a></h3>
+        <p class="cs-k r" style="--i:3">Telegram MiniApp на блокчейне TON</p>
+        <p class="r" style="--i:4">Согласован геймдизайн и экономика игры. Подготовлено финальное ТЗ и уточнения. Спроектирован и утвержден интерактивный прототип в Miro.</p>
+        <div class="btns r" style="--i:5"><a class="btn" href="https://freeblock.dev/cases/blockchains/pinot"><span>Открыть кейс</span><span class="vh"> piNot</span></a><a class="btn btn-o btn-v" href="https://www.youtube.com/watch?v=LD5QCcCji34" target="_blank" rel="noopener"><span>Видео</span></a></div>
+      </article>
+    </div>
+    <a class="cue link cs-all r" data-cue="20.9,26.2" href="https://freeblock.dev/cases">Посмотреть все кейсы</a>
+  </div>
+</section>
+
+<section class="sec reviews" id="reviews" data-world="blue" data-keys="27,28,29" style="--n:3;--step:105;--tail:180">
+  <div class="pin">
+    <div class="cue sec-h" data-cue="26.84,29.16">
+      <p class="tag r">03 / Опыт сотрудничества</p>
+      <h2 class="d h2 h2-s"><span class="ln" style="--i:1"><span>О работе</span></span> <span class="ln" style="--i:2"><span>с FreeBlock —</span></span> <span class="ln" style="--i:3"><span>словами</span></span> <span class="ln" style="--i:4"><span>клиентов</span></span></h2>
+      <a class="link r" style="--i:4" href="https://freeblock.dev/feedback">Все отзывы</a>
+    </div>
+    <figure class="cue rv" data-cue="26.86,27.34">
+      <blockquote data-words cite="https://t.me/freeblock_feedback_ru/8"><p>В итоге получили полноценный рабочий продукт. Команда ответственная, на связи и заинтересована в результате. Могу рекомендовать для разработки сложных проектов.</p></blockquote>
+      <figcaption class="r" style="--i:8"><b><a href="https://t.me/SpineraHQ" target="_blank" rel="noopener">Spinera</a></b><span>Разработка продукта</span><span>Фрагмент отзыва. <a class="link" href="https://t.me/freeblock_feedback_ru/8" target="_blank" rel="noopener">Оригинал</a></span></figcaption>
+    </figure>
+    <figure class="cue rv" data-cue="27.66,28.34">
+      <blockquote data-words cite="https://t.me/freeblock_feedback_ru/7"><p>Команда погрузилась в проект, предложила понятную архитектуру и поэтапный план работы. Все ключевые функции MVP были реализованы с учетом требований к безопасности и масштабированию.</p></blockquote>
+      <figcaption class="r" style="--i:8"><b><a href="https://t.me/T0T613" target="_blank" rel="noopener">Andrew</a></b><span>Криптовалютный кошелёк · Web &amp; Mobile</span><span>Фрагмент отзыва. <a class="link" href="https://t.me/freeblock_feedback_ru/7" target="_blank" rel="noopener">Оригинал</a></span></figcaption>
+    </figure>
+    <figure class="cue rv" data-cue="28.66,29.16">
+      <blockquote data-words cite="https://t.me/freeblock_feedback_ru/6"><p>Команда оперативно откликается и профессионально подходит к работе. Мы видим реальные улучшения платформы, особенно в серверной части и в области безопасности. Есть ещё некоторые моменты, над которыми мы работаем, но коммуникация хорошая, и всё движется в правильном направлении.</p></blockquote>
+      <figcaption class="r" style="--i:8"><b><a href="https://t.me/beexpay_official" target="_blank" rel="noopener">BeeXPay.app</a></b><span>Backend и безопасность платформы</span><span>Фрагмент отзыва. <a class="link" href="https://t.me/freeblock_feedback_ru/6" target="_blank" rel="noopener">Оригинал</a></span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec approach" id="approach" data-world="white" data-keys="30,31,32,33,34" style="--n:5;--step:80;--tail:180">
+  <div class="pin">
+    <div class="cue sec-h" data-cue="29.86,33.4">
+      <p class="tag r">04 / Как устроена работа</p>
+      <h2 class="d h2"><span class="ln" style="--i:1"><span>Понятные шаги.</span></span> <span class="ln" style="--i:2"><span>Проверяемый</span></span> <span class="ln" style="--i:3"><span>результат.</span></span></h2>
+    </div>
+    <div class="pr-items">
+      <article class="cue pr" data-cue="29.88,30.36">
+        <p class="num r"><b>01</b> / 04</p>
+        <h3 class="d h3"><span class="ln" style="--i:1"><span>Задача</span></span> <span class="ln" style="--i:2"><span>и оценка</span></span></h3>
+        <p class="r" style="--i:3">Обсуждаем пользователей, основной сценарий и ограничения. Определяем состав MVP и факторы стоимости.</p>
+      </article>
+      <article class="cue pr" data-cue="30.64,31.36">
+        <p class="num r"><b>02</b> / 04</p>
+        <h3 class="d h3"><span class="ln" style="--i:1"><span>Архитектура</span></span> <span class="ln" style="--i:2"><span>и прототип</span></span></h3>
+        <p class="r" style="--i:3">Прорабатываем интерфейс, данные, интеграции и доступы. Согласуем этапы и критерии готовности.</p>
+      </article>
+      <article class="cue pr" data-cue="31.64,32.36">
+        <p class="num r"><b>03</b> / 04</p>
+        <h3 class="d h3"><span class="ln" style="--i:1"><span>Разработка</span></span> <span class="ln" style="--i:2"><span>и проверка</span></span></h3>
+        <p class="r" style="--i:3">Показываем промежуточные результаты, тестируем сценарии и обсуждаем изменения по мере работы.</p>
+      </article>
+      <article class="cue pr" data-cue="32.64,33.38">
+        <p class="num r"><b>04</b> / 04</p>
+        <h3 class="d h3"><span class="ln" style="--i:1"><span>Запуск</span></span> <span class="ln" style="--i:2"><span>и развитие</span></span></h3>
+        <p class="r" style="--i:3">Готовим инфраструктуру и документацию. Согласуем поддержку, исправления и дальнейшее развитие продукта.</p>
+      </article>
+    </div>
+    <div class="cue team" data-cue="33.7,34.14">
+      <h3 class="d h2"><span class="ln" style="--i:1"><span>Одна команда</span></span> <span class="ln" style="--i:2"><span>для всего</span></span> <span class="ln" style="--i:3"><span>продукта</span></span></h3>
+      <div class="btns r" style="--i:4">
+        <a class="btn" href="https://freeblock.dev/company"><span>О компании и команде</span></a>
+        <a class="btn btn-o" href="https://t.me/FreeBlockOfficial" target="_blank" rel="noopener"><span>@FreeBlockOfficial</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec stack" id="stack" data-world="ink" data-keys="35,36" style="--n:2;--step:110;--tail:170">
+  <div class="pin">
+    <div class="cue sk-h" data-cue="34.88,36.16">
+      <h3 class="d h2"><span class="ln" style="--i:1"><span>Стек под задачу</span></span> <span class="ln" style="--i:2"><span>продукта</span></span></h3>
+      <p class="lead r" style="--i:3">Выбираем технологии и сети под архитектуру, интеграции и требования проекта. В лентах — 20 наиболее используемых в наших проектах позиций из каталога.</p>
+    </div>
+    <div class="cue ribbons" data-cue="34.92,36.16">
+      <div class="rb r" style="--i:4">
+        <p class="rb-h"><span>Технологии</span> <a class="link" href="https://freeblock.dev/technologies">Все технологии</a></p>
+        <div class="rb-v"><ul class="rb-t"><li><a href="https://freeblock.dev/technology/react"><img src="/logos/react.svg" width="40" height="40" alt="" loading="lazy" decoding="async">React</a></li><li><a href="https://freeblock.dev/technology/nodejs"><img src="/logos/nodejs.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Node.js</a></li><li><a href="https://freeblock.dev/technology/type_script"><img src="/logos/type_script.svg" width="40" height="40" alt="" loading="lazy" decoding="async">TypeScript</a></li><li><a href="https://freeblock.dev/technology/nextjs"><img src="/logos/nextjs.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Next.JS</a></li><li><a href="https://freeblock.dev/technology/docker"><img src="/logos/docker.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Docker</a></li><li><a href="https://freeblock.dev/technology/nestjs"><img src="/logos/nestjs.svg" width="40" height="40" alt="" loading="lazy" decoding="async">NestJS</a></li><li><a href="https://freeblock.dev/technology/js"><img src="/logos/js.svg" width="40" height="40" alt="" loading="lazy" decoding="async">JS</a></li><li><a href="https://freeblock.dev/technology/web3"><img src="/logos/web3.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Web3</a></li><li><a href="https://freeblock.dev/technology/postgresql"><img src="/logos/postgresql.svg" width="40" height="40" alt="" loading="lazy" decoding="async">PostgreSQL</a></li><li><a href="https://freeblock.dev/technology/solidity"><img src="/logos/solidity.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Solidity</a></li><li><a href="https://freeblock.dev/technology/mongodb"><img src="/logos/mongodb.svg" width="40" height="40" alt="" loading="lazy" decoding="async">MongoDB</a></li><li><a href="https://freeblock.dev/technology/php"><img src="/logos/php.svg" width="40" height="40" alt="" loading="lazy" decoding="async">PHP</a></li><li><a href="https://freeblock.dev/technology/laravel"><img src="/logos/laravel.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Laravel</a></li><li><a href="https://freeblock.dev/technology/reactnative"><img src="/logos/reactnative.svg" width="40" height="40" alt="" loading="lazy" decoding="async">React Native</a></li><li><a href="https://freeblock.dev/technology/mysql"><img src="/logos/mysql.svg" width="40" height="40" alt="" loading="lazy" decoding="async">MySQL</a></li><li><a href="https://freeblock.dev/technology/rest"><img src="/logos/rest.svg" width="40" height="40" alt="" loading="lazy" decoding="async">REST</a></li><li><a href="https://freeblock.dev/technology/vue"><img src="/logos/vue.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Vue</a></li><li><a href="https://freeblock.dev/technology/nuxt"><img src="/logos/nuxt.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Nuxt.js</a></li><li><a href="https://freeblock.dev/technology/tailwind_css"><img src="/logos/tailwind_css.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Tailwind CSS</a></li><li><a href="https://freeblock.dev/technology/websocket"><img src="/logos/websocket.svg" width="40" height="40" alt="" loading="lazy" decoding="async">WebSocket</a></li></ul></div>
+      </div>
+      <div class="rb rb-2 r" style="--i:6">
+        <p class="rb-h"><span>Блокчейны, с которыми работаем</span> <a class="link" href="https://freeblock.dev/blockchain">Все блокчейны</a></p>
+        <div class="rb-v"><ul class="rb-t"><li><a href="https://freeblock.dev/blockchain/ethereum"><img src="/logos/ethereum.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Ethereum</a></li><li><a href="https://freeblock.dev/blockchain/binance"><img src="/logos/binance.svg" width="40" height="40" alt="" loading="lazy" decoding="async">BSC</a></li><li><a href="https://freeblock.dev/blockchain/polygon"><img src="/logos/polygon.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Polygon</a></li><li><a href="https://freeblock.dev/blockchain/tron"><img src="/logos/tron.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Tron</a></li><li><a href="https://freeblock.dev/blockchain/solana"><img src="/logos/solana.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Solana</a></li><li><a href="https://freeblock.dev/blockchain/bitcoin"><img src="/logos/bitcoin.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Bitcoin</a></li><li><a href="https://freeblock.dev/blockchain/ton"><img src="/logos/ton.svg" width="40" height="40" alt="" loading="lazy" decoding="async">TON</a></li><li><a href="https://freeblock.dev/blockchain/arbitrum"><img src="/logos/arbitrum.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Arbitrum</a></li><li><a href="https://freeblock.dev/blockchain/base"><img src="/logos/base.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Base</a></li><li><a href="https://freeblock.dev/blockchain/avalanche"><img src="/logos/avalanche.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Avalanche</a></li><li><a href="https://freeblock.dev/blockchain/cosmos"><img src="/logos/cosmos.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Cosmos</a></li><li><a href="https://freeblock.dev/blockchain/near"><img src="/logos/near.svg" width="40" height="40" alt="" loading="lazy" decoding="async">NEAR</a></li><li><a href="https://freeblock.dev/blockchain/optimism"><img src="/logos/optimism.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Optimism</a></li><li><a href="https://freeblock.dev/blockchain/ripple"><img src="/logos/ripple.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Ripple</a></li><li><a href="https://freeblock.dev/blockchain/sui"><img src="/logos/sui.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Sui</a></li><li><a href="https://freeblock.dev/blockchain/cronos"><img src="/logos/cronos.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Cronos</a></li><li><a href="https://freeblock.dev/blockchain/gnosis"><img src="/logos/gnosis.svg" width="40" height="40" alt="" loading="lazy" decoding="async">GNOSIS</a></li><li><a href="https://freeblock.dev/blockchain/neo"><img src="/logos/neo.svg" width="40" height="40" alt="" loading="lazy" decoding="async">NEO</a></li><li><a href="https://freeblock.dev/blockchain/aptos"><img src="/logos/aptos.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Aptos</a></li><li><a href="https://freeblock.dev/blockchain/scroll"><img src="/logos/scroll.svg" width="40" height="40" alt="" loading="lazy" decoding="async">Scroll</a></li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec flow faq" id="questions" data-world="ice" data-keys="37">
+  <div class="faq-in">
+    <div class="cue" data-cue="36.86,37.3">
+      <p class="tag r">05 / Перед началом</p>
+      <h2 class="d h2"><span class="ln" style="--i:1"><span>Что обычно</span></span> <span class="ln" style="--i:2"><span>спрашивают</span></span></h2>
+    </div>
+    <div class="cue faq-l" data-cue="36.9,37.4">
+      <details class="qa r" style="--i:2" open><summary>Можно обратиться без технического задания?<i aria-hidden="true"></i></summary><div><p>Да. Начните с описания идеи, пользователей и главного сценария. Поможем определить границы MVP, требования и вопросы, которые нужно решить до разработки.</p></div></details>
+      <details class="qa r" style="--i:3"><summary>Как формируется стоимость разработки?<i aria-hidden="true"></i></summary><div><p>Оцениваем объём интерфейсов, бизнес-логику, интеграции, работу с активами и требования к инфраструктуре. После обсуждения задачи подготовим состав работ и оценку по этапам.</p></div></details>
+      <details class="qa r" style="--i:4"><summary>Сколько занимает разработка блокчейн-проекта?<i aria-hidden="true"></i></summary><div><p>Срок зависит от состава продукта и его текущего состояния. Отдельный модуль и платформа с backend, интерфейсами и интеграциями требуют разного объёма работы. План и этапы согласуем после разбора задачи.</p></div></details>
+      <details class="qa r" style="--i:5"><summary>Можно доработать существующий продукт?<i aria-hidden="true"></i></summary><div><p>Да. Сначала изучим текущий код, архитектуру и ограничения. Затем предложим план доработок, интеграций или развития отдельных модулей.</p></div></details>
+      <details class="qa r" style="--i:6"><summary>Работаете с NDA и кому принадлежит код?<i aria-hidden="true"></i></summary><div><p>Перед обсуждением деталей можем подписать NDA. Порядок передачи исходного кода, доступов и прав на результат фиксируем в договоре.</p></div></details>
+      <details class="qa r" style="--i:7"><summary>Как вы подходите к безопасности?<i aria-hidden="true"></i></summary><div><p>Прорабатываем доступы и модель угроз, тестируем ключевые сценарии. Для смарт-контрактов отдельно согласуем объём аудита и проверку исправлений. Любая проверка имеет границы и не исключает все риски.</p></div></details>
+      <details class="qa r" style="--i:8"><summary>Какие блокчейны и технологии используете?<i aria-hidden="true"></i></summary><div><p>Работаем с EVM-сетями, TON, Solana и другими платформами из нашего каталога. Выбор зависит от продукта, экосистемы, интеграций и действующих правил платформы.</p></div></details>
+      <details class="qa r" style="--i:9"><summary>Что происходит после запуска?<i aria-hidden="true"></i></summary><div><p>Согласуем формат поддержки, документацию и доступы. Дальнейшие задачи — исправления, новые сценарии, оптимизация и развитие интеграций — планируем по потребностям продукта.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec flow contact" id="estimate" data-world="blue" data-keys="38,39">
+  <div class="ct-a">
+    <div class="cue" data-cue="37.86,38.62">
+      <p class="tag r">FreeBlock / Обсудить проект</p>
+      <h2 class="d h1"><span class="ln il" style="--i:1"><span>Какой</span></span> <span class="ln il" style="--i:1"><span>продукт</span></span><br class="wide"> <span class="ln" style="--i:2"><span>вы хотите</span></span> <span class="ln" style="--i:3"><span>создать?</span></span></h2>
+    </div>
+  </div>
+  <div class="ct-b">
+    <div class="ct-l cue" data-io>
+      <p class="lead r">Расскажите о задаче. Обсудим состав MVP, интеграции и план разработки — затем подготовим оценку по объёму работ.</p>
+      <ul class="ct-links">
+        <li class="r" style="--i:1"><a href="https://t.me/FreeBlockOfficial" target="_blank" rel="noopener"><small>Telegram</small><b>@FreeBlockOfficial</b></a></li>
+        <li class="r" style="--i:2"><a href="mailto:info@freeblock.dev"><small>Email</small><b>info@freeblock.dev</b></a></li>
+        <li class="r" style="--i:3"><a href="https://freeblock.dev/assets/presentation_ru.pdf" target="_blank" rel="noopener"><small>Презентация FreeBlock, PDF</small><b>Скачать презентацию</b></a></li>
+      </ul>
+    </div>
+    <form class="form cue" data-io id="form" action="/api/order" method="post" enctype="multipart/form-data" data-success-url="/order/success" data-error="Не удалось отправить заявку. Попробуйте ещё раз или напишите нам напрямую." data-sending="Отправляем…">
+      <fieldset class="r">
+        <legend>Как с вами связаться?</legend>
+        <div class="seg" role="group" aria-label="Как с вами связаться?">
+          <button type="button" data-way="telegram" aria-pressed="true">Telegram</button>
+          <button type="button" data-way="phone" aria-pressed="false">Телефон</button>
+          <button type="button" data-way="email" aria-pressed="false">Email</button>
+        </div>
+        <p class="hint" id="way-hint">Достаточно одного контакта — выберите удобный способ связи.</p>
+      </fieldset>
+      <div class="field r" data-field="telegram" style="--i:1"><label for="f-tg">Ваш Telegram</label><input id="f-tg" name="telegram" type="text" placeholder="@username" autocomplete="username" maxlength="190" aria-describedby="way-hint"></div>
+      <div class="field r" data-field="phone" style="--i:1"><label for="f-ph">Ваш телефон</label><input id="f-ph" name="phone" type="tel" autocomplete="tel" maxlength="50" aria-describedby="way-hint"></div>
+      <div class="field r" data-field="email" style="--i:1"><label for="f-em">Email</label><input id="f-em" name="email" type="email" placeholder="you@company.com" autocomplete="email" maxlength="190" aria-describedby="way-hint"></div>
+      <div class="field r" style="--i:2"><label for="f-de">Что хотите создать? <span>(необязательно)</span></label><textarea id="f-de" name="details" rows="4" maxlength="4000" placeholder="Идея продукта, для кого он, ключевые функции, интеграции. Если есть ТЗ или прототип — добавьте ссылку."></textarea></div>
+      <div class="trap" aria-hidden="true"><label for="f-we">Website</label><input id="f-we" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <p class="status" role="alert" hidden></p>
+      <div class="form-end r" style="--i:3">
+        <button class="btn btn-l" type="submit"><span>Обсудить проект</span></button>
+        <p class="hint">Отправляя форму, вы соглашаетесь с <a href="https://freeblock.dev/politics">политикой конфиденциальности</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" data-world="ink">
+  <div class="ft-top">
+    <div class="ft-c">
+      <h2 class="ft-h">Мы в соцсетях</h2>
+      <ul class="soc"><li><a href="https://t.me/freeblock_dev" target="_blank" rel="noopener" aria-label="Telegram"><svg><use href="#s-tg"/></svg></a></li><li><a href="https://www.youtube.com/@freeblock_dev" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#s-youtube"/></svg></a></li><li><a href="https://www.tiktok.com/@freeblock_dev" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#s-tiktok"/></svg></a></li><li><a href="https://x.com/FreeBlockdev" target="_blank" rel="noopener" aria-label="X"><svg><use href="#s-x"/></svg></a></li><li><a href="https://www.instagram.com/freeblock.dev/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#s-insta"/></svg></a></li><li><a href="https://www.linkedin.com/company/freeblock/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#s-linkedin"/></svg></a></li><li><a href="https://www.facebook.com/groups/freeblock/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#s-fb"/></svg></a></li><li><a href="https://vk.com/freeblocks" target="_blank" rel="noopener" aria-label="ВКонтакте"><svg><use href="#s-vk"/></svg></a></li><li><a href="https://www.behance.net/Freeblock" target="_blank" rel="noopener" aria-label="Behance"><svg><use href="#s-be"/></svg></a></li><li><a href="https://bitcointalk.org/index.php?topic=5465274.0" target="_blank" rel="noopener" aria-label="Bitcointalk"><svg><use href="#s-bitcointalk"/></svg></a></li></ul>
+    </div>
+    <div class="ft-c">
+      <h2 class="ft-h">На связи</h2>
+      <ul class="ft-call">
+        <li><a href="https://t.me/FreeBlockOfficial" target="_blank" rel="noopener"><small>Telegram</small>@FreeBlockOfficial</a></li>
+        <li><a href="mailto:info@freeblock.dev"><small>Email</small>info@freeblock.dev</a></li>
+        <li><a href="tel:+47529878589"><small>RU</small>+4 752 987 85 89</a></li>
+        <li><a href="tel:+48698370212"><small>PL</small>+48 698 370 212</a></li>
+      </ul>
+    </div>
+    <div class="ft-c">
+      <h2 class="ft-h">Наши офисы</h2>
+      <address><b>Минск</b> Карла Либкнехта 66, Минск, Беларусь</address>
+      <address><b>Варшава</b> Józefa Piusa Dziekońskiego 1, 00-728 Warsaw, Poland</address>
+    </div>
+  </div>
+  <div class="ft-s"><h2 class="d">Наши услуги</h2><a class="link" href="https://freeblock.dev/services">Все услуги</a></div>
+  <div class="ft-nav">
+    <section><h3>Blockchain и Web3</h3><ul><li><a href="https://freeblock.dev/smart-contracts">Смарт-контракты</a></li><li><a href="https://freeblock.dev/smart-contracts/escrow">Эскроу-контракты</a></li><li><a href="https://freeblock.dev/smart-contract-audit">Аудит смарт-контрактов</a></li><li><a href="https://freeblock.dev/trc-erc-bep-20">Разработка токенов</a></li><li><a href="https://freeblock.dev/razrabotka-stejblkoina">Стейблкоины</a></li><li><a href="https://freeblock.dev/razrabotka-nft-smart-kontrakta-erc721-erc1155">NFT-проекты</a></li><li><a href="https://freeblock.dev/smart-contracts/rwa-tokenization">Токенизация активов</a></li><li><a href="https://freeblock.dev/investment-platform-development">Инвестиционные платформы</a></li><li><a href="https://freeblock.dev/razrabotka-blokchejn-igr-pod-klyuch">Блокчейн-игры</a></li><li><a href="https://freeblock.dev/blockchains">Разработка блокчейнов</a></li></ul></section>
+    <section><h3>Криптопродукты</h3><ul><li><a href="https://freeblock.dev/wallets">Криптокошельки</a></li><li><a href="https://freeblock.dev/razrabotkaka-kriptovalyutnoj-cex-birzhi">Криптобиржи CEX</a></li><li><a href="https://freeblock.dev/razrabotka-kriptovalyutnoj-dex-birzhi">Криптобиржи DEX</a></li><li><a href="https://freeblock.dev/prediction-market-development">Рынки предсказаний</a></li><li><a href="https://freeblock.dev/exchangers">Криптообменники</a></li><li><a href="https://freeblock.dev/razrabotka-kriptoprocessinga">Криптопроцессинг</a></li><li><a href="https://freeblock.dev/payment-system-development">Платёжные системы</a></li><li><a href="https://freeblock.dev/trading-bots">Торговые боты</a></li><li><a href="https://freeblock.dev/razrabotka-p2p-crypto-proektov">P2P криптопроекты</a></li></ul></section>
+    <section><h3>Приложения и ПО</h3><ul><li><a href="https://freeblock.dev/telegram-webapp">Telegram Mini Apps</a></li><li><a href="https://freeblock.dev/ios-app">Приложения для iOS</a></li><li><a href="https://freeblock.dev/android-apps">Приложения для Android</a></li><li><a href="https://freeblock.dev/cross-platform-applications">Кроссплатформенные приложения</a></li><li><a href="https://freeblock.dev/vpn-development">VPN-сервисы</a></li><li><a href="https://freeblock.dev/saas-services">SaaS-сервисы</a></li><li><a href="https://freeblock.dev/front-end">Frontend-разработка</a></li><li><a href="https://freeblock.dev/back-end">Backend-разработка</a></li><li><a href="https://freeblock.dev/full-stack-dev">Full-stack разработка</a></li><li><a href="https://freeblock.dev/vibe-coding-support">Сопровождение вайбкодинга</a></li></ul></section>
+    <section><h3>Компания</h3><ul><li><a href="https://freeblock.dev/">Главная</a></li><li><a href="https://freeblock.dev/company">О FREEBLOCK</a></li><li><a href="https://freeblock.dev/team">Команда</a></li><li><a href="https://freeblock.dev/cases">Кейсы</a></li><li><a href="https://freeblock.dev/feedback">Отзывы</a></li><li><a href="https://freeblock.dev/blog">Блог</a></li><li><a href="https://freeblock.dev/design">Дизайн</a></li><li><a href="https://freeblock.dev/marketing">Маркетинг</a></li><li><a href="https://freeblock.dev/order">Обсудить проект</a></li><li><a href="https://freeblock.ai/" target="_blank" rel="noopener">ИИ для бизнеса, freeblock.ai</a></li></ul></section>
+  </div>
+  <p class="ft-word d" aria-hidden="true">FreeBlock</p>
+  <div class="ft-end">
+    <p>© 2026 FreeBlock. Все права защищены.</p>
+    <p>Владелец сайта: ALIAKSEI MIALESHKA NIP: 5361977687</p>
+    <a href="https://freeblock.dev/politics">Политика конфиденциальности</a>
+    <a class="up" href="#hero">Наверх</a>
+  </div>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
